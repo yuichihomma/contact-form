@@ -1,0 +1,48 @@
+.thanks__content {
+    position: relative;
+    margin: 0 auto;
+    padding: 120px 20px;
+    text-align: center;
+    background-color: #ffffff;
+    color: #7c6a58;
+}
+
+.thanks__background {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 120px;
+    font-weight: 300;
+    color: rgba(200, 185, 170, 0.25);
+    z-index: 1;
+    user-select: none;
+    pointer-events: none;
+}
+
+.thanks__message {
+    position: relative;
+    z-index: 2;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.thanks__button {
+    position: relative;
+    z-index: 2;
+}
+
+.thanks__hone-btn {
+    display: inline-block;
+    background-color: #8b7a6b;
+    color: #fff;
+    padding: 10px 30px;
+    text-decoration:none;
+    font-size: 14px;
+    border-radius: 3px;
+    transition: 0.2s;
+}
+
+.thanks__hone-btn:hover {
+    background-color: #6f5e4f;
+}
